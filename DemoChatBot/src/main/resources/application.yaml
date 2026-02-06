@@ -1,3 +1,6 @@
 spring:
   application:
     name: DemoChatBot
+  ai:
+    openai:
+      api-key: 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
